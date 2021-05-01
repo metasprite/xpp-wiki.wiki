@@ -1,4 +1,4 @@
-The client module currently implements these components:
+The core module currently implements these components:
 * [Animation](Animation)
 * [Console](Console)
 * [Demo](Demo)
