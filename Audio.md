@@ -5,6 +5,8 @@ Audio
 
 Handles PortAudio streams and audio resources.
 
+------
+
 ```
 void init(uint32_t rate = 32000)
 ```
@@ -50,6 +52,8 @@ Audio::SPC
 ------
 
 SPC loading, playback, and APU manipulation. Implemented through either Blargg's `snes_spc` or Alpha-II's `SNESAPU`, depending on whether `SPC_BLARGG` or `SPC_SNESAPU` is defined. Define `SPC_NONE` to disable SPC support entirely.
+
+------
 
 ```
 enum Interp
