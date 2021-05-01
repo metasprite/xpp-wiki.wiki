@@ -124,3 +124,12 @@ Set sample rate. Resampling is not implemented yet. Should only be used by `Audi
 void pa_callback();
 ```
 Callback run to fill the PortAudio stream.
+
+Examples
+------
+
+Load and play Boomer Kuwanger's music, and play a charged shot sound in the left ear:
+```c++
+Audio::SPC::load("spc/x1/kuwanger.spc");
+Audio::SPC::play_sound(SPC_CHARGED_SHOT, -100);
+```
