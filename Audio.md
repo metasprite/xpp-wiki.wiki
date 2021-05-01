@@ -1,4 +1,4 @@
-The `Audio` component manages audio resources, and handles playback, mixing, and resampling of audio. It is currently implemented using [PortAudio](http://www.portaudio.com/).
+The `Audio` component manages audio resources, and handles playback, mixing, and resampling of audio. The official client implements it through [PortAudio](http://www.portaudio.com/).
 
 Audio
 ------
