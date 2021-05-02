@@ -131,5 +131,6 @@ Examples
 Load and play Boomer Kuwanger's music, and play a charged shot sound in the left ear:
 ```c++
 Audio::SPC::load("spc/x1/kuwanger.spc");
+Audio::SPC::play();
 Audio::SPC::play_sound(SPC_CHARGED_SHOT, -100);
 ```
