@@ -1,9 +1,9 @@
 The `Audio` component manages audio resources, and handles playback, mixing, and resampling of audio. The official client implements it through [PortAudio](http://www.portaudio.com/).
 
-Audio (a_portaudio.hpp)
+Audio
 ------
 
-Handles PortAudio streams and audio resources.
+Handles PortAudio streams and audio resources. Implemented in `a_portaudio.cpp`.
 
 ------
 
@@ -48,10 +48,10 @@ static bool create_stream(PaStream *stream, PaStreamCallback *callback);
 static bool play_stream(PaStream *stream);
 ```
 
-Audio::SPC (a_spc.hpp)
+Audio::SPC
 ------
 
-SPC loading, playback, and APU manipulation. Implemented through either Blargg's `snes_spc` or Alpha-II's `SNESAPU`, depending on whether `SPC_BLARGG` or `SPC_SNESAPU` is defined. Define `SPC_NONE` to disable SPC support entirely.
+SPC loading, playback, and APU manipulation. Implemented through either Blargg's `snes_spc` or Alpha-II's `SNESAPU`, depending on whether `SPC_BLARGG` or `SPC_SNESAPU` is defined. Define `SPC_NONE` to disable SPC support entirely. Implemented in `a_spc_*.cpp`.
 
 ------
 
