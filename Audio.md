@@ -121,6 +121,16 @@ void set_sample_rate(uint32_t rate);
 Set sample rate. Resampling is not implemented yet. Should only be used by `Audio`.
 
 ```c++
+void fade_in(uint8_t speed);
+```
+Fade in the SPC music track. Does not affect other sounds.
+
+```c++
+void fade_out(uint8_t speed);
+```
+Fade out the SPC music track. Does not affect other sounds.
+
+```c++
 void pa_callback();
 ```
 Callback run to fill the PortAudio stream.
