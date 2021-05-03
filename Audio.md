@@ -3,7 +3,7 @@ The `Audio` component manages audio resources, and handles playback, mixing, and
 Audio
 ------
 
-Handles PortAudio streams and audio resources. Implemented in `a_portaudio.cpp`.
+Handles PortAudio streams and audio resources.
 
 ------
 
@@ -51,7 +51,7 @@ static bool play_stream(PaStream *stream);
 Audio::SPC
 ------
 
-SPC loading, playback, and APU manipulation. Implemented through either Blargg's `snes_spc` or Alpha-II's `SNESAPU`, depending on whether `SPC_BLARGG` or `SPC_SNESAPU` is defined. Define `SPC_NONE` to disable SPC support entirely. Implemented in `a_spc_*.cpp`.
+SPC loading, playback, and APU manipulation. Implemented through either Blargg's `snes_spc` or Alpha-II's `SNESAPU`, depending on whether `SPC_BLARGG` or `SPC_SNESAPU` is defined. Define `SPC_NONE` to disable SPC support entirely.
 
 ------
 
